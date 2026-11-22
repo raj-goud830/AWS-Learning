@@ -1,0 +1,55 @@
+# Amazon EC2 – Virtual Servers in AWS ☁️
+
+## What is Amazon EC2?
+
+Amazon EC2 (Elastic Compute Cloud) is an AWS service that provides scalable virtual servers called EC2 Instances.
+
+It allows users to run applications, host websites, and manage computing workloads without purchasing physical servers.
+
+## Key EC2 Components
+
+| Component | Description |
+|---|---|
+| AMI | Template used to launch an instance |
+| Instance Type | Defines CPU, memory, and networking capacity |
+| Key Pair | Used for secure instance access |
+| Security Group | Controls network traffic |
+| EBS | Provides persistent block storage |
+
+## EC2 Instance Types
+
+- General Purpose
+- Compute Optimized
+- Memory Optimized
+- Storage Optimized
+- Accelerated Computing
+
+## Benefits of EC2
+
+- Scalable virtual servers
+- Flexible operating system choices
+- Multiple instance configurations
+- Pay-as-you-go pricing options
+- Integration with other AWS services
+
+## Practical Learning
+
+My EC2 learning activities:
+
+- [ ] Understand EC2 instances.
+- [ ] Explore different instance types.
+- [ ] Learn about AMIs and key pairs.
+- [ ] Understand Security Groups.
+- [ ] Explore EBS volumes.
+- [ ] Launch and connect to an EC2 instance.
+
+## Resources
+
+- [AWS EC2 Official Documentation](https://docs.aws.amazon.com/ec2/)
+- [Amazon EC2](https://aws.amazon.com/ec2/)
+
+---
+
+**Learning AWS one service at a time! 🚀**
+
+#AWS #EC2 #CloudComputing #DevOps
