@@ -19,6 +19,10 @@ AWS-Learning/
 ├── README.md
 └── cloud computing/
 	└── cloud computing
+└── Beginnig of AWS/
+	└── Beginnig of AWS
+└── EC2-virtualServer/
+	└── EC2-virtualServer	
 ```
 
 ## Getting started
