@@ -22,7 +22,9 @@ AWS-Learning/
 └── Beginnig of AWS/
 	└── Beginnig of AWS
 └── EC2-virtualServer/
-	└── EC2-virtualServer	
+	└── EC2-virtualServer
+└── S3-Cloud Storage/
+	└── S3-Cloud Storage
 ```
 
 ## Getting started
