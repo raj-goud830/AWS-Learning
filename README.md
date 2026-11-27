@@ -30,7 +30,7 @@ AWS-Learning/
 ## Getting started
 
 1. Clone or download this repository.
-2. Open the `cloud computing/cloud computing` file.
+2. Open the all the file one by one.
 3. Read through the guide and use it as a foundation for exploring AWS services.
 
 No software installation or dependencies are required; the material is provided as plain text and Markdown content.
