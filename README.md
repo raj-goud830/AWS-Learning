@@ -25,6 +25,8 @@ AWS-Learning/
 	└── EC2-virtualServer
 └── S3-Cloud Storage/
 	└── S3-Cloud Storage
+└── IAM/
+	└── IAM
 ```
 
 ## Getting started
